@@ -2,6 +2,8 @@
 
 gm. i never saw a horse. people told me about it. i made exactly what they said.
 
+**see it and make one in ur browser: [sma11world.github.io/never-seen-one](https://sma11world.github.io/never-seen-one/)**
+
 ![a horse in a box, stuck in a traffic jam](pictures/box-in-the-jam.png)
 
 *"they move it around in a box. long hair. all on one side."* and it got stuck in a traffic jam.
