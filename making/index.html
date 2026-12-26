@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>never seen one: how it was made</title>
+<meta name="description" content="Horses by someone who never saw a horse. People told him about it, and he made exactly what they said."><meta property="og:title" content="never seen one"><meta property="og:description" content="Horses by someone who never saw a horse. People told him about it, and he made exactly what they said."><meta property="og:image" content="https://sma11world.github.io/never-seen-one/making/final/box-in-the-jam.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../look/favicon.png"><link rel="stylesheet" href="../look/style.css"></head><body><main>
+<header><h1>never seen one</h1><a href="https://sma11world.github.io/sma11world/" aria-label="sma11world"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../look/globe.png"><img src="../look/globe.gif" width="256" height="256" alt=""></picture></a></header>
+<p>Horses by someone who never saw a horse. People told him about it, and he made exactly what they said.</p>
+<div class="go"><a class="main" href="../tool/index.html">make one</a><a href="../index.html">the pictures</a><a href="https://github.com/sma11world/never-seen-one">get the tool</a></div>
+<figure id="chosen" hidden><img alt=""><figcaption></figcaption><p><a>make this one yourself</a></p></figure>
+<h2>every change</h2>
+<p>These are the main steps.</p>
+<section class="step"><img src="001.jpg" loading="lazy" alt="The picture after change 1"><div><h3>1. Plain clay</h3><p>First it was plain clay. The idea was already funny, so it stayed.</p></div></section>
+<section class="step"><img src="002.jpg" loading="lazy" alt="The picture after change 2"><div><h3>2. Real fur</h3><p>It looked great, but after a while every horse was furry and kind of the same.</p></div></section>
+<section class="step"><img src="003.jpg" loading="lazy" alt="The picture after change 3"><div><h3>3. Weird shapes</h3><p>So the weird shapes came back, with ten skins and places to stand in. Every picture gets the same light and fog.</p></div></section>
+<script>
+const PICTURES = {"90":["final/blinkers.jpg","\"So it wears blinkers. Idk.\"","A grumpy purple beaded horse with car turn signals on both sides of its head"],"91":["final/box-in-the-jam.jpg","\"They move it around in a box. Long hair. All on one side.\" It got stuck in a traffic jam.","A shaggy grey horse in a cardboard box, stuck in red jam with toy cars"],"97":["final/round-one.jpg","\"It's huge but the legs are so skinny.\" They found it on a lake bed.","A round shiny purple horse on four thin legs, in a lake that is also a bed"]};
+function choose() { const n = location.hash.slice(1), p = PICTURES[n], f = document.getElementById('chosen'); f.hidden = !p; if (!p) return; const i = f.querySelector('img'); i.src = p[0]; i.alt = p[2]; f.querySelector('figcaption').textContent = p[1]; f.querySelector('a').href = '../tool/index.html#' + n; }
+addEventListener('hashchange', choose); choose();
+</script>
+<footer>Free, MIT license. The pictures it makes are CC BY 4.0. Made by <a href="https://sma11world.github.io/sma11world/">sma11world</a>, with AI.</footer>
+</main></body></html>

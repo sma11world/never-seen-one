@@ -1,0 +1,52 @@
+/* The same file is in every sma11world tool. Change it in one place, then copy it to all of them. */
+@font-face { font-family: Zeroes; font-weight: 400 700; src: url(zeroes-three.otf); font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #000; font: 20px/1.5 Zeroes, Verdana, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 48px 20px 72px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin: 0 0 16px; }
+header a { flex: none; display: block; width: clamp(36px, 9vw, 92px); }
+h1 { margin: 0; color: #0000FF; font-weight: 400; font-size: clamp(32px, 8.4vw, 84px); line-height: 1; overflow-wrap: anywhere; }
+h2 { margin: 64px 0 16px; font-weight: 400; font-size: 30px; line-height: 1.2; }
+h3 { margin: 0 0 8px; font-weight: 400; font-size: 20px; line-height: 1.3; }
+p { max-width: 58ch; margin: 0 0 16px; }
+a { color: #0000FF; }
+img, canvas { display: block; width: 100%; height: auto; }
+figure { margin: 0; }
+figcaption, .gray, footer { color: #767676; font-size: 16px; }
+figcaption { margin-top: 8px; }
+.go { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 32px; }
+.go a, .go button { padding: 11px 20px; border: 1px solid #0000FF; background: #fff; color: #0000FF; font: inherit; text-decoration: none; cursor: pointer; }
+.go .main { background: #0000FF; color: #fff; }
+.go a:hover, .go button:hover { text-decoration: underline; }
+.go button:disabled { opacity: .5; cursor: default; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+.best { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 16px; }
+.best > :first-child { grid-column: span 2; grid-row: span 2; }
+.best a { color: inherit; text-decoration: none; }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.make { display: grid; grid-template-columns: minmax(0, 640px) minmax(0, 1fr); gap: 24px 32px; align-items: start; }
+.make canvas { aspect-ratio: 1; background: #eee; transition: opacity .2s; }
+.make canvas.busy { opacity: .35; }
+#say { min-height: 6em; }
+pre { margin: 0 0 16px; padding: 14px 16px; border: 1px solid #767676; font: 15px/1.5 Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+input { width: 7em; margin-left: 8px; padding: 9px 12px; border: 1px solid #767676; font: inherit; }
+.step { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 12px 28px; align-items: start; padding: 28px 0; border-top: 1px solid #ddd; }
+#chosen { max-width: 640px; }
+.failures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; font-size: 16px; }
+.failures > div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 14px; align-items: start; }
+.failures p { margin: 0 0 4px; }
+[hidden] { display: none !important; }
+footer { margin-top: 72px; }
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  main { padding-top: 24px; }
+  .go { gap: 8px; margin: 16px 0 24px; }
+  .go a, .go button { padding: 7px 10px; font-size: 15px; }
+  .three { gap: 8px; }
+  .three:has(figcaption) { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .best { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .best > :first-child { grid-row: auto; }
+  .make, .step, .failures { grid-template-columns: minmax(0, 1fr); }
+  #say { min-height: 4em; }
+}
+@media (prefers-reduced-motion: reduce) { .make canvas { transition: none; } }

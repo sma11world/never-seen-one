@@ -1,0 +1,36 @@
+{
+ "name": "never seen one",
+ "github": "sma11world",
+ "line": "Horses by someone who never saw a horse. People told him about it, and he made exactly what they said.",
+ "by": "Made by sma11world, with AI.",
+ "license": "MIT license. The pictures it makes are CC BY 4.0",
+ "licenseLong": "The code is free, MIT license. The pictures it makes are CC BY 4.0.",
+ "story": "These are the main steps.",
+ "pictures": [
+  {
+   "n": 91,
+   "file": "final/box-in-the-jam.jpg",
+   "alt": "A shaggy grey horse in a cardboard box, stuck in red jam with toy cars",
+   "caption": "\"They move it around in a box. Long hair. All on one side.\" It got stuck in a traffic jam."
+  },
+  {
+   "n": 90,
+   "file": "final/blinkers.jpg",
+   "alt": "A grumpy purple beaded horse with car turn signals on both sides of its head",
+   "caption": "\"So it wears blinkers. Idk.\""
+  },
+  {
+   "n": 97,
+   "file": "final/round-one.jpg",
+   "alt": "A round shiny purple horse on four thin legs, in a lake that is also a bed",
+   "caption": "\"It's huge but the legs are so skinny.\" They found it on a lake bed."
+  }
+ ],
+ "files": [
+  "never-seen-one.js"
+ ],
+ "does": "It has a list of things people really say about horses. It picks a few, takes every word literally, and builds that in 3D. No AI runs in the tool, and no pictures go in.",
+ "use": "The page makes simple clay horses. The shiny and furry ones up top need [Blender](https://www.blender.org) 5, Chrome and Node 22, which are all free. The picture lands in `pictures/97.png`.\n\n    ./horse.sh 97\n    ./horse.sh 97 1200 48                   bigger and cleaner\n    ./horse.sh 97 600 24 moss none storm    pick the skin, the air and the place\n\nIf you are not on a Mac, tell it where things are: `BLENDER=/path/to/blender CHROME=/path/to/chrome ./horse.sh 97`",
+ "works": "- `horses.js` has the things people say about horses. They were written ahead of time. To add one, use `IDEAS` or `EXTRA`, then draw it in `build()`.\n- `shape.js` turns a horse into a solid 3D model on your graphics card.\n- `studio.py` has the skins, the light and the look. To add a skin, use `SKINS` and `skinmat()`.\n- `scenes.py` has the places, which are also taken literally. To add one, write a function and put it in `PLACES`, then give its main color to `MAIN` in `studio.py`.\n- `tool/never-seen-one.js` is the simple clay version for the browser.",
+ "know": "- Changing a list changes which horse each number makes. If you change `horses.js`, delete `shapes/` so they get made again.\n- If you add a line, it should be something people really say. That is the whole joke.\n- It was only tested on one Mac. Windows and Linux might need fixing.\n- Some faces are hard to see, mostly sleepy ones and ones with long hair.\n- Each shape takes up 10 to 25 MB in `shapes/`. You can delete it whenever you want."
+}
